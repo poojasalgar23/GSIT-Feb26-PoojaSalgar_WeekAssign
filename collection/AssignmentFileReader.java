@@ -57,7 +57,7 @@ public class AssignmentFileReader {
 	            e.printStackTrace();
 	        }
 
-	        // Print statistics
+	    
 	        System.out.println("Total Lines: " + lineCount);
 	        System.out.println("Total Words: " + wordCount);
 	        System.out.println("Total Characters: " + charCount);
